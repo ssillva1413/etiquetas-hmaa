@@ -1,16 +1,91 @@
-# React + Vite
+# Sistema de Gerenciamento de Chamados
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web desenvolvida para facilitar a abertura, organização e acompanhamento de chamados de suporte técnico.
 
-Currently, two official plugins are available:
+O sistema permite que profissionais registrem problemas, acompanhem solicitações e que a equipe responsável gerencie os atendimentos de maneira centralizada.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Demonstração online:** [Acessar Sistema de Tickets](https://sistema-tickets-dusky.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Funcionalidades
 
-## Expanding the ESLint configuration
+- Abertura de chamados de suporte técnico.
+- Identificação do profissional e setor solicitante.
+- Descrição detalhada dos problemas.
+- Classificação por prioridade.
+- Gerenciamento de status dos chamados.
+- Acompanhamento dos atendimentos.
+- Registro de comentários e interações.
+- Identificação dos responsáveis pelos atendimentos.
+- Filtros e paginação de chamados.
+- Exportação de informações para planilhas.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias utilizadas
+
+### Frontend
+- React 19
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- React Router
+
+### Backend
+- Node.js
+- Express
+
+### Banco de dados
+- PostgreSQL
+
+### Outras ferramentas
+- Git
+- GitHub
+- Vercel
+- Linux
+
+## 📂 Estrutura do projeto
+
+```text
+Sistema_Tickets/
+│
+├── backend/
+│   └── Arquivos do servidor e API
+│
+├── frontend/
+│   └── Aplicação React
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## 💻 Objetivo do projeto
+
+O projeto foi desenvolvido com o objetivo de centralizar solicitações de suporte técnico, melhorar a organização dos atendimentos e facilitar o acompanhamento dos problemas reportados pelos usuários.
+
+A aplicação demonstra conhecimentos em desenvolvimento Full Stack, integração entre frontend e backend, manipulação de dados e utilização de banco de dados relacional.
+
+## 🔗 Links
+
+**Demonstração online:**  
+https://sistema-tickets-dusky.vercel.app/
+
+**Repositório GitHub:**  
+https://github.com/ssillva1413/Sistema_Tickets
+
+---
+
+## 👨‍💻 Desenvolvedor
+
+**Saulo Silva**
+
+Desenvolvedor Web com foco em aplicações Full Stack, desenvolvimento de sistemas e soluções digitais.
+
+**GitHub:** [@ssillva1413](https://github.com/ssillva1413)
+
+**Portfólio:** [Acessar portfólio profissional](https://portfolio-umber-beta-46.vercel.app/)
+
+---
+
+⭐ Projeto desenvolvido para demonstrar conhecimentos práticos em desenvolvimento de aplicações web.
