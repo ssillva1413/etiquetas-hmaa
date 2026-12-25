@@ -6,6 +6,14 @@ O sistema permite que profissionais registrem problemas, acompanhem solicitaçõ
 
 🌐 **Demonstração online:** [Acessar Sistema de Tickets](https://sistema-tickets-dusky.vercel.app/)
 
+## 🔒 Disponibilidade e acesso
+
+O Sistema de Gerenciamento de Chamados foi desenvolvido para utilização interna no ambiente hospitalar.
+
+**Importante:** A aplicação possui acesso restrito à infraestrutura de rede do hospital. Portanto, sua utilização não está disponível publicamente pela internet.
+
+O sistema foi projetado para atender às necessidades internas de suporte técnico, permitindo a abertura, organização e acompanhamento dos chamados pelos profissionais autorizados.
+
 ---
 
 ## 🚀 Funcionalidades
